@@ -7,3 +7,4 @@ def check_news(headline):
     return "Likely Real"
 
 print(check_news("Breaking: Scientists discover new planet"))
+print("Model loaded successfully")
